@@ -170,6 +170,10 @@ whatever seed file you supply.
 
 ## Presentation
 
+`DEMO_RUNBOOK.md` — every command, expected response and talk track for the live
+demo, all values verified against the shipped dataset. Read this before rehearsing.
+
+
 `slides.html` — a self-contained 13-slide deck (no build step, no network needed).
 Open it in any browser. Arrow keys or space to advance, dots to jump, swipe on
 mobile. Every figure in it is cross-checked against `artifacts/metrics.json`.

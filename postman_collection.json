@@ -1,0 +1,466 @@
+{
+  "info": {
+    "name": "Payer Match — Record Linkage Demo",
+    "description": "Live demo requests for the payer-name record linkage POC.\n\nSetup:\n1. Start the API:  python -m src.api\n2. Import this collection\n3. Check the collection variable baseUrl (default http://localhost:5001)\n\nFolder 1 contains the six demo scenarios in presentation order. Each request has\ntest assertions, so Run Collection doubles as a pre-demo verification suite —\nexpect all tests green against the shipped dataset.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:5001", "type": "string" }
+  ],
+  "item": [
+    {
+      "name": "0 — Preflight",
+      "item": [
+        {
+          "name": "Health check",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('200 OK', () => pm.response.to.have.status(200));",
+                  "const j = pm.response.json();",
+                  "pm.test('FS model loaded', () => pm.expect(j.fs_model_loaded).to.be.true);",
+                  "pm.test('ML model loaded', () => pm.expect(j.ml_model_loaded).to.be.true);",
+                  "pm.test('1200 accounts', () => pm.expect(j.n_accounts).to.eql(1200));",
+                  "pm.test('1713 identities', () => pm.expect(j.n_identities).to.eql(1713));",
+                  "pm.test('32 features', () => pm.expect(j.n_features).to.eql(32));",
+                  "pm.test('T_upper = 0.9', () => pm.expect(j.thresholds.T_upper).to.eql(0.9));",
+                  "pm.test('trust threshold = 3', () => pm.expect(j.thresholds.trust_promotion_threshold).to.eql(3));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": { "raw": "{{baseUrl}}/health", "host": ["{{baseUrl}}"], "path": ["health"] },
+            "description": "Run this first. If any assertion fails, do not start the demo — the artifacts are stale or missing. Fix with: python -m src.run_all"
+          }
+        }
+      ]
+    },
+    {
+      "name": "1 — Demo scenarios (in order)",
+      "item": [
+        {
+          "name": "Beat 1 — Exact cardholder match",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const j = pm.response.json();",
+                  "pm.test('200 OK', () => pm.response.to.have.status(200));",
+                  "pm.test('decision = AUTO_RESOLVE_CARDHOLDER', () => pm.expect(j.decision).to.eql('AUTO_RESOLVE_CARDHOLDER'));",
+                  "pm.test('matched Andre Lefevr', () => pm.expect(j.top_candidate.name).to.eql('Andre Lefevr'));",
+                  "pm.test('comparison level = exact', () => pm.expect(j.top_candidate.comparison_level).to.eql('exact'));",
+                  "pm.test('FS prob ~0.9986', () => pm.expect(j.top_candidate.fs_probability).to.be.closeTo(0.9986, 0.001));",
+                  "pm.test('ML prob ~0.9990', () => pm.expect(j.top_candidate.ml_probability).to.be.closeTo(0.9990, 0.001));",
+                  "pm.test('3 candidates were blocked in', () => pm.expect(j.candidates.length).to.eql(3));",
+                  "pm.test('8 pipeline stages traced', () => pm.expect(j.trace.length).to.eql(8));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"account_id\": \"ACC-100000\",\n  \"payer_name\": \"Andre Lefevr\"\n}"
+            },
+            "url": { "raw": "{{baseUrl}}/score", "host": ["{{baseUrl}}"], "path": ["score"] },
+            "description": "Clean baseline. Talking point: open the trace, stage 3_block — three candidates, not a million. Every payment carries an account number, so this is verification against a closed set."
+          }
+        },
+        {
+          "name": "Beat 2 — Initial-only forename (the 'S Gupta' case)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const j = pm.response.json();",
+                  "pm.test('decision = AUTO_RESOLVE_CARDHOLDER', () => pm.expect(j.decision).to.eql('AUTO_RESOLVE_CARDHOLDER'));",
+                  "pm.test('comparison level = initial_match', () => pm.expect(j.top_candidate.comparison_level).to.eql('initial_match'));",
+                  "pm.test('FS prob ~0.9887', () => pm.expect(j.top_candidate.fs_probability).to.be.closeTo(0.9887, 0.001));",
+                  "pm.test('ML prob ~0.9626', () => pm.expect(j.top_candidate.ml_probability).to.be.closeTo(0.9626, 0.001));",
+                  "const wf = j.waterfall;",
+                  "pm.test('waterfall has 3 components', () => pm.expect(wf.length).to.eql(3));",
+                  "pm.test('prior weight ~ -1.371', () => pm.expect(wf[0].weight).to.be.closeTo(-1.371, 0.01));",
+                  "pm.test('name evidence ~ +7.774', () => pm.expect(wf[1].weight).to.be.closeTo(7.774, 0.01));",
+                  "pm.test('total match weight ~ 6.449', () => pm.expect(wf[2].running_total).to.be.closeTo(6.449, 0.01));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"account_id\": \"ACC-100000\",\n  \"payer_name\": \"A Lefevr\"\n}"
+            },
+            "url": { "raw": "{{baseUrl}}/score", "host": ["{{baseUrl}}"], "path": ["score"] },
+            "description": "The waterfall in this response matches slide REC 08 exactly: -1.371 prior, +7.774 name evidence, +0.046 term frequency, total +6.449 -> P = 0.9887.\n\nTalking point: initial-only forename with a matching surname is a listed close-match category in the EPC Verification of Payee rulebook. We are aligned with the regulation, not inventing our own tolerance."
+          }
+        },
+        {
+          "name": "Beat 3 — Unknown payer abstains",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const j = pm.response.json();",
+                  "pm.test('decision = REVIEW_NEW_PAYER', () => pm.expect(j.decision).to.eql('REVIEW_NEW_PAYER'));",
+                  "pm.test('confidence band = low', () => pm.expect(j.confidence_band).to.eql('low'));",
+                  "pm.test('comparison level = no_match', () => pm.expect(j.top_candidate.comparison_level).to.eql('no_match'));",
+                  "pm.test('FS prob very low', () => pm.expect(j.top_candidate.fs_probability).to.be.below(0.01));",
+                  "pm.test('still returns a closest candidate', () => pm.expect(j.top_candidate.name).to.be.a('string'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"account_id\": \"ACC-100000\",\n  \"payer_name\": \"Ousmane Konate Diarra\"\n}"
+            },
+            "url": { "raw": "{{baseUrl}}/score", "host": ["{{baseUrl}}"], "path": ["score"] },
+            "description": "Talking point: it still returns the closest candidate with a score. It just says clearly that nobody on this account looks like this. It does not force a match."
+          }
+        },
+        {
+          "name": "Beat 4 — Trusted alternate payer auto-resolves",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const j = pm.response.json();",
+                  "pm.test('decision = AUTO_RESOLVE_TRUSTED_PAYER', () => pm.expect(j.decision).to.eql('AUTO_RESOLVE_TRUSTED_PAYER'));",
+                  "pm.test('identity type = alternate_payer', () => pm.expect(j.top_candidate.identity_type).to.eql('alternate_payer'));",
+                  "pm.test('trust state = trusted', () => pm.expect(j.top_candidate.trust_state).to.eql('trusted'));",
+                  "pm.test('FS prob ~0.9986', () => pm.expect(j.top_candidate.fs_probability).to.be.closeTo(0.9986, 0.001));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"account_id\": \"ACC-100021\",\n  \"payer_name\": \"Laure Ibrahima\"\n}"
+            },
+            "url": { "raw": "{{baseUrl}}/score", "host": ["{{baseUrl}}"], "path": ["score"] },
+            "description": "Cardholder is Sci Mamadou. Laure Ibrahima is an unrelated third-party payer — zero name similarity to the cardholder.\n\nTalking point: it resolves automatically because a human approved it three times and we remembered. No string model could have done this."
+          }
+        },
+        {
+          "name": "Beat 5 — Governance overrides a perfect match ★",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const j = pm.response.json();",
+                  "pm.test('decision = REVIEW_TRUST_SUSPENDED', () => pm.expect(j.decision).to.eql('REVIEW_TRUST_SUSPENDED'));",
+                  "pm.test('band = governance_override', () => pm.expect(j.confidence_band).to.eql('governance_override'));",
+                  "pm.test('trust state = suspended', () => pm.expect(j.top_candidate.trust_state).to.eql('suspended'));",
+                  "pm.test('comparison level = exact', () => pm.expect(j.top_candidate.comparison_level).to.eql('exact'));",
+                  "pm.test('FS prob ~0.999 — a PERFECT match', () => pm.expect(j.top_candidate.fs_probability).to.be.above(0.99));",
+                  "pm.test('ML prob ~0.999 — also perfect', () => pm.expect(j.top_candidate.ml_probability).to.be.above(0.99));",
+                  "pm.test('...and it STILL goes to review', () => pm.expect(j.decision).to.include('REVIEW'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"account_id\": \"ACC-100173\",\n  \"payer_name\": \"Benali Ndiay\"\n}"
+            },
+            "url": { "raw": "{{baseUrl}}/score", "host": ["{{baseUrl}}"], "path": ["score"] },
+            "description": "THE STRONGEST 20 SECONDS OF THE DEMO. Pause here.\n\nPerfect name match. Both models at 0.999. And it still goes to a human, because this payer was rejected once and trust was suspended.\n\nTalking point: the score answers 'same name'. Governance answers 'allowed through'. They are different questions and the second one wins."
+          }
+        },
+        {
+          "name": "Beat 6 — FS guard vetoes an overconfident ML score ★★",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const j = pm.response.json();",
+                  "pm.test('decision = REVIEW_AMBIGUOUS', () => pm.expect(j.decision).to.eql('REVIEW_AMBIGUOUS'));",
+                  "const c = j.candidates;",
+                  "pm.test('two candidates returned', () => pm.expect(c.length).to.eql(2));",
+                  "pm.test('both at initial_match level', () => {",
+                  "  pm.expect(c[0].comparison_level).to.eql('initial_match');",
+                  "  pm.expect(c[1].comparison_level).to.eql('initial_match');",
+                  "});",
+                  "pm.test('FS scores them IDENTICALLY (margin 0)', () => pm.expect(Math.abs(c[0].fs_probability - c[1].fs_probability)).to.be.below(0.001));",
+                  "pm.test('ML separates them by ~0.196', () => pm.expect(Math.abs(c[0].ml_probability - c[1].ml_probability)).to.be.closeTo(0.196, 0.02));",
+                  "pm.test('explanation cites the FS tie', () => pm.expect(j.explanation.toLowerCase()).to.include('identically'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"account_id\": \"ACC-100146\",\n  \"payer_name\": \"I Rousseau\"\n}"
+            },
+            "url": { "raw": "{{baseUrl}}/score", "host": ["{{baseUrl}}"], "path": ["score"] },
+            "description": "Cardholder Ibrahima Rousseau. Registered alternate payer Isabelle Rousseau. Payment from 'I Rousseau' — it could be either person.\n\nFellegi-Sunter scores them identically (0.9860 vs 0.9860, margin zero) because the evidence genuinely cannot separate them.\n\nLightGBM separates them by 0.196 on character-length differences that carry no identity information — and would have auto-resolved to the WRONG person.\n\nTalking point: the model you can read caught the failure the model you cannot read created."
+          }
+        }
+      ]
+    },
+    {
+      "name": "2 — Real GRIP contract",
+      "item": [
+        {
+          "name": "Score a raw exceptionsRequest payload",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const j = pm.response.json();",
+                  "pm.test('200 OK', () => pm.response.to.have.status(200));",
+                  "pm.test('card number resolved to an account', () => pm.expect(j.mapped_payload.account_id).to.be.a('string'));",
+                  "pm.test('payorName extracted', () => pm.expect(j.mapped_payload.payer_name).to.eql('Girard Rnaud'));",
+                  "pm.test('remit narrative carried through', () => pm.expect(j.mapped_payload.remit_narrative).to.include('DE:'));",
+                  "pm.test('decision produced', () => pm.expect(j.result.decision).to.eql('AUTO_RESOLVE_CARDHOLDER'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"exceptionsRequest\": {\n    \"exceptionCaseDetailGrp\": [\n      {\n        \"bankAccountIdentifier\": \"REDACTED\",\n        \"custBankAccountIdentifier\": \"FR7641969790813120415\",\n        \"currencyCode\": \"EUR\",\n        \"customerIdentificationDetails\": {\n          \"cardMemberAccountNumber\": \"3759717064181373\",\n          \"corporateRemitControlAccountNumber\": null\n        },\n        \"customerName\": \"Girard Rnaud\",\n        \"payorName\": \"Girard Rnaud\",\n        \"exceptionRemitInfo\": [\n          \"/LIB/VIR INST RE 255133912837 DE: GIRARD RNAUD DATE: 15/01/2025 00:00 MOTIF: Amex reward fee **706418**3 RNAUD\"\n        ],\n        \"exceptionRecievedTimestamp\": \"2025-01-15T00:00:00\",\n        \"externalTrackerIdentifier\": \"TXN-63a2093c0a72fb32\",\n        \"instrumentCode\": \"WIRE\",\n        \"paymentAmount\": 5039.28,\n        \"paymentDirectionIndicator\": \"CREDIT\",\n        \"paymentTypeIdentifier\": \"PT_OTHER\",\n        \"processingCountryCode\": \"FR\",\n        \"programContext\": \"PAYMENT\",\n        \"programId\": \"FR_SGEN_CAMT_EOD\",\n        \"rejectReason\": \"NAME_MISMATCH\",\n        \"transactionCode\": \"RRCT\",\n        \"uniqueMessageIdentifier\": \"bb72588f-a03b-4bdc-9ae9-22a62ba7630e\"\n      }\n    ],\n    \"sourceSystemCode\": \"MTCH_ENGINE\"\n  }\n}"
+            },
+            "url": { "raw": "{{baseUrl}}/score/raw", "host": ["{{baseUrl}}"], "path": ["score", "raw"] },
+            "description": "This is the ACTUAL production contract shape — the same me-to-grip-request.json structure from the billpay-inbound-processor repo, nulls and all.\n\nUse this if anyone challenges the synthetic data: the system consumes the real interface, resolves the card number to an account, extracts payorName and the remit narrative, and returns a decision."
+          }
+        }
+      ]
+    },
+    {
+      "name": "3 — Model internals",
+      "item": [
+        {
+          "name": "Fellegi-Sunter weight table",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const j = pm.response.json();",
+                  "pm.test('8 comparison levels', () => pm.expect(j.weight_table.length).to.eql(8));",
+                  "const exact = j.weight_table.find(r => r.comparison_level === 'exact');",
+                  "pm.test('exact weight ~ +10.84', () => pm.expect(exact.match_weight_log2).to.be.closeTo(10.844, 0.01));",
+                  "const none = j.weight_table.find(r => r.comparison_level === 'no_match');",
+                  "pm.test('no_match weight ~ -6.49', () => pm.expect(none.match_weight_log2).to.be.closeTo(-6.494, 0.01));",
+                  "pm.test('prior weight ~ -1.371', () => pm.expect(j.prior_weight_log2).to.be.closeTo(-1.371, 0.01));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": { "raw": "{{baseUrl}}/model/fs", "host": ["{{baseUrl}}"], "path": ["model", "fs"] },
+            "description": "The ENTIRE trained probabilistic model — eight rows. Talking point: you can audit this by eye and hand it to a regulator."
+          }
+        },
+        {
+          "name": "Feature contract (32 features)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const j = pm.response.json();",
+                  "pm.test('32 features', () => pm.expect(j.n_features).to.eql(32));",
+                  "pm.test('includes jw_full', () => pm.expect(j.features).to.include('jw_full'));",
+                  "pm.test('includes surname_tf_weight', () => pm.expect(j.features).to.include('surname_tf_weight'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": { "raw": "{{baseUrl}}/model/features", "host": ["{{baseUrl}}"], "path": ["model", "features"] },
+            "description": "Every feature is a deterministic string, phonetic or as-of history comparison. No embeddings, no neural networks."
+          }
+        },
+        {
+          "name": "Full metrics + business impact",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const j = pm.response.json();",
+                  "pm.test('auto-resolution rate = 87.8%', () => pm.expect(j.business.auto_resolution_rate).to.be.closeTo(0.878, 0.002));",
+                  "pm.test('zero false auto-approvals', () => pm.expect(j.business.false_auto_approvals).to.eql(0));",
+                  "pm.test('19,859 events replayed', () => pm.expect(j.business.total_events).to.eql(19859));",
+                  "pm.test('FS test PR-AUC ~0.985', () => pm.expect(j.fs_test.pr_auc).to.be.closeTo(0.9847, 0.002));",
+                  "pm.test('ML test PR-AUC ~0.9995', () => pm.expect(j.ml_test.pr_auc).to.be.closeTo(0.9995, 0.002));",
+                  "const occ = j.business.alternate_payer_review_rate_by_occurrence;",
+                  "pm.test('occurrence 1-3 always reviewed', () => pm.expect(occ[0].review_rate).to.eql(1));",
+                  "pm.test('occurrence 4 collapses below 40%', () => pm.expect(occ[3].review_rate).to.be.below(0.4));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": { "raw": "{{baseUrl}}/metrics", "host": ["{{baseUrl}}"], "path": ["metrics"] },
+            "description": "Everything on slides REC 09 and REC 12 comes from here. The last two assertions verify the headline repeat-payer effect: 100% review for occurrences 1-3, collapsing at occurrence 4 when the N=3 trust threshold fires."
+          }
+        }
+      ]
+    },
+    {
+      "name": "4 — Trust audit trail",
+      "item": [
+        {
+          "name": "Account with a TRUSTED payer",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const j = pm.response.json();",
+                  "const alt = j.identities.find(i => i.identity_type === 'alternate_payer');",
+                  "pm.test('alternate payer present', () => pm.expect(alt).to.not.be.undefined);",
+                  "pm.test('trust state = trusted', () => pm.expect(alt.trust.state).to.eql('trusted'));",
+                  "pm.test('4 approvals recorded', () => pm.expect(alt.trust.evidence_count).to.eql(4));",
+                  "pm.test('dated approval history exists', () => pm.expect(alt.trust.history.length).to.be.above(0));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": { "raw": "{{baseUrl}}/accounts/ACC-100021", "host": ["{{baseUrl}}"], "path": ["accounts", "ACC-100021"] },
+            "description": "THE AUDIT TRAIL. Returns the dated approval history per identity — every state transition with its timestamp.\n\nUse this right after Beat 4. Talking point: this is what an auditor asks for. Not 'the model said 0.99' but 'a named reviewer approved this payer on these four dates'."
+          }
+        },
+        {
+          "name": "Account with a SUSPENDED payer",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const j = pm.response.json();",
+                  "const alt = j.identities.find(i => i.identity_type === 'alternate_payer');",
+                  "pm.test('trust state = suspended', () => pm.expect(alt.trust.state).to.eql('suspended'));",
+                  "pm.test('one rejection was enough', () => pm.expect(alt.trust.rejection_count).to.eql(1));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": { "raw": "{{baseUrl}}/accounts/ACC-100173", "host": ["{{baseUrl}}"], "path": ["accounts", "ACC-100173"] },
+            "description": "Pair with Beat 5. Shows the asymmetry concretely: three approvals to earn trust, ONE rejection to lose it. Trust is slow to earn and instant to lose — that asymmetry is the fraud control."
+          }
+        },
+        {
+          "name": "Browse accounts",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/accounts?limit=5",
+              "host": ["{{baseUrl}}"],
+              "path": ["accounts"],
+              "query": [{ "key": "limit", "value": "5" }]
+            },
+            "description": "Use this if you need to find another account live. Change limit as needed."
+          }
+        }
+      ]
+    },
+    {
+      "name": "5 — Error handling",
+      "item": [
+        {
+          "name": "Missing payer_name → 400",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('400 Bad Request', () => pm.response.to.have.status(400));",
+                  "pm.test('names the missing field', () => pm.expect(pm.response.json().error).to.include('payer_name'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"account_id\": \"ACC-100000\"\n}" },
+            "url": { "raw": "{{baseUrl}}/score", "host": ["{{baseUrl}}"], "path": ["score"] },
+            "description": "Only show this if someone asks about input validation. Otherwise skip — never demo an error path unprompted."
+          }
+        },
+        {
+          "name": "Unknown account → 404",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('404 Not Found', () => pm.response.to.have.status(404));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": { "raw": "{{baseUrl}}/accounts/ACC-DOES-NOT-EXIST", "host": ["{{baseUrl}}"], "path": ["accounts", "ACC-DOES-NOT-EXIST"] }
+          }
+        }
+      ]
+    }
+  ]
+}
