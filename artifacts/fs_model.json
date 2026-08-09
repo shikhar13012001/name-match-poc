@@ -1,0 +1,69 @@
+{
+  "m": {
+    "exact": 0.6166666666666667,
+    "exact_normalized": 0.1226027397260274,
+    "high_similarity": 0.16789954337899543,
+    "initial_match": 0.04251141552511416,
+    "phonetic_match": 0.000502283105022831,
+    "moderate_similarity": 0.03511415525114155,
+    "surname_only": 0.004703196347031964,
+    "no_match": 0.01
+  },
+  "u": {
+    "exact": 0.0003355112131379128,
+    "exact_normalized": 0.00037082818294190356,
+    "high_similarity": 0.0038672081935369946,
+    "initial_match": 0.0001942433339219495,
+    "phonetic_match": 0.0004061451527458944,
+    "moderate_similarity": 0.04607098710930602,
+    "surname_only": 0.04762493378068162,
+    "no_match": 0.9011301430337277
+  },
+  "weights": {
+    "exact": 10.843914165951789,
+    "exact_normalized": 8.36902461009306,
+    "high_similarity": 5.4401620616011686,
+    "initial_match": 7.773841398920543,
+    "phonetic_match": 0.3065053225793303,
+    "moderate_similarity": -0.39180578085657963,
+    "surname_only": -3.340003619053339,
+    "no_match": -6.493663572902437
+  },
+  "prior": 0.2788292533815625,
+  "prior_weight": -1.3709589473016643,
+  "level_counts": {
+    "exact": {
+      "n_match": 6752,
+      "n_nonmatch": 9
+    },
+    "exact_normalized": {
+      "n_match": 1342,
+      "n_nonmatch": 10
+    },
+    "high_similarity": {
+      "n_match": 1838,
+      "n_nonmatch": 109
+    },
+    "initial_match": {
+      "n_match": 465,
+      "n_nonmatch": 5
+    },
+    "phonetic_match": {
+      "n_match": 5,
+      "n_nonmatch": 11
+    },
+    "moderate_similarity": {
+      "n_match": 384,
+      "n_nonmatch": 1304
+    },
+    "surname_only": {
+      "n_match": 51,
+      "n_nonmatch": 1348
+    },
+    "no_match": {
+      "n_match": 109,
+      "n_nonmatch": 25515
+    }
+  },
+  "surname_tf_size": 79
+}

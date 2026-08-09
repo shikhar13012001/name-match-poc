@@ -1,0 +1,1777 @@
+[
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7641969790813120415",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759717064181373",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Girard Rnaud",
+            "payorName": "Girard Rnaud",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 255133912837 DE: GIRARD RNAUD DATE: 15/01/2025 00:00 MOTIF: Amex reward fee **706418**3 RNAUD"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T00:00:00",
+            "externalTrackerIdentifier": "TXN-63a2093c0a72fb32",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 5039.28,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "bb72588f-a03b-4bdc-9ae9-22a62ba7630e"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-57961",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T00:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 5039.28,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759717064181373",
+            "cardHolderName": "Girard Rnaud",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 5039.28,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-63a2093c0a72fb32",
+        "exceptionCaseIdentifier": "FR-57961",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "bdd39d56-435f-40db-bc3c-84660aa169d3"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T00:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7650313092438208734",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759982099910611",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Leila Pierre",
+            "payorName": "Leila Pierre",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 824589272806 DE: LEILA PIERRE DATE: 15/01/2025 00:00 MOTIF: Amex reward fee **209991**1 PIERRE"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T00:00:00",
+            "externalTrackerIdentifier": "TXN-3de6f6e3d0fa09d9",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 5310.82,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "24acbb4a-831c-44e8-bf5e-411a41c04838"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-285400",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T00:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 5310.82,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759982099910611",
+            "cardHolderName": "Leila Pierre",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 5310.82,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-3de6f6e3d0fa09d9",
+        "exceptionCaseIdentifier": "FR-285400",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "746bd68b-538f-47e5-b64c-4cee0d8b2bcd"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T00:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7620817425015151252",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759816548835033",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Vincent Boucher",
+            "payorName": "Vincent Boucher",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 676467005760 DE: VINCENT BOUCHER DATE: 15/01/2025 00:00 MOTIF: Amex reward fee **654883**3 BOUCHER"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T00:00:00",
+            "externalTrackerIdentifier": "TXN-84f657062e6abde9",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 2528.94,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "51d55b15-339f-4512-938b-7cc95e7ab102"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-503204",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T00:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 2528.94,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759816548835033",
+            "cardHolderName": "Vincent Boucher",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 2528.94,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-84f657062e6abde9",
+        "exceptionCaseIdentifier": "FR-503204",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "6eb90a6b-9a25-45fd-9131-aff858f14411"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T00:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7693944339634638043",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759297389509112",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Ousmane Sylla",
+            "payorName": "Ousmane Sylla",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 722806722845 DE: OUSMANE SYLLA DATE: 15/01/2025 00:00 MOTIF: Amex reward fee **738950**2 SYLLA"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T00:00:00",
+            "externalTrackerIdentifier": "TXN-4b6373434f0c8036",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 1482.79,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "f204279c-5ded-466e-86c1-1c576f439136"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-851026",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T00:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 1482.79,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759297389509112",
+            "cardHolderName": "Ousmane Sylla",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 1482.79,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-4b6373434f0c8036",
+        "exceptionCaseIdentifier": "FR-851026",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "bdfa64de-c33d-4ee8-9ff8-16148203ade8"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T00:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7674657883056789933",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759356033145333",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Sci Hugo",
+            "payorName": "Sci Hugo",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 693036616613 DE: SCI HUGO DATE: 15/01/2025 00:00 MOTIF: Amex reward fee **603314**3 HUGO"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T00:00:00",
+            "externalTrackerIdentifier": "TXN-70bd638f0468b8d5",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 42.68,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "a699d49f-9113-414b-a65f-505d950338aa"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-47958",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T00:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 42.68,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759356033145333",
+            "cardHolderName": "Sci Hugo",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 42.68,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-70bd638f0468b8d5",
+        "exceptionCaseIdentifier": "FR-47958",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "22718f68-36e5-43cc-b055-74da886a2497"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T00:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7649690359063017687",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759268879050103",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Leila Vincent",
+            "payorName": "Leila Vincent",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 238118623110 DE: LEILA VINCENT DATE: 15/01/2025 00:00 MOTIF: Amex reward fee **887905**3 VINCENT"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T00:00:00",
+            "externalTrackerIdentifier": "TXN-2622201345e70ca2",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 2782.75,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "f5e12ecf-995c-41a1-a665-459f44e8949e"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-922293",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T00:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 2782.75,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CORPORATE_CARD",
+            "cardAccountNumber": "3759268879050103",
+            "cardHolderName": "Leila Vincent",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 2782.75,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-2622201345e70ca2",
+        "exceptionCaseIdentifier": "FR-922293",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "6533a049-d78e-4dad-ad5c-0a58be9c5bed"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T00:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7613923634046369381",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759113502163915",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Claire Sas",
+            "payorName": "Clayre Sas",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 481898343757 DE: CLAYRE SAS DATE: 15/01/2025 00:00 MOTIF: Amex reward fee **350216**5 SAS"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T00:00:00",
+            "externalTrackerIdentifier": "TXN-b33ca1a9e4ed9907",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 5191.83,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "eff9cf56-a67b-4868-a1d4-43253817526d"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-746801",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T00:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 5191.83,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759113502163915",
+            "cardHolderName": "Claire Sas",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 5191.83,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-b33ca1a9e4ed9907",
+        "exceptionCaseIdentifier": "FR-746801",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "f109454f-fe79-40ec-971d-bad23158f2cf"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T00:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7620686973075180728",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759945117361757",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Aica Karim",
+            "payorName": " Aica Karim  ",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 356925732104 DE:  AICA KARIM   DATE: 15/01/2025 00:00 MOTIF: Amex reward fee **511736**7 KARIM"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T00:00:00",
+            "externalTrackerIdentifier": "TXN-47b71fdbf1b06b0a",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 1484.35,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "37c5a39b-9c6f-451d-b5ae-762f413a9203"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-916575",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T00:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 1484.35,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759945117361757",
+            "cardHolderName": "Aica Karim",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 1484.35,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-47b71fdbf1b06b0a",
+        "exceptionCaseIdentifier": "FR-916575",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "3573d251-daa7-49bc-a6f8-684bc244c9b5"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T00:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7615014240134175617",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759803126944073",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Mercier Leila",
+            "payorName": "Leila Merceir",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 744599615549 DE: LEILA MERCEIR DATE: 15/01/2025 01:00 MOTIF: Amex reward fee **312694**3 MERCEIR"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T01:00:00",
+            "externalTrackerIdentifier": "TXN-cbd3ff4ec1f0ebf7",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 1605.8,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "b6f06a73-dddc-4e4b-a7ec-9cdbea873f9a"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-850536",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T01:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 1605.8,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759803126944073",
+            "cardHolderName": "Mercier Leila",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 1605.8,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-cbd3ff4ec1f0ebf7",
+        "exceptionCaseIdentifier": "FR-850536",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "a097fa8f-769f-41d8-84cd-4d3eda0496ad"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T01:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7687293161010839492",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759118733909032",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Lucas Leroy",
+            "payorName": "Martin Mohamed",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 497513331126 DE: MARTIN MOHAMED DATE: 15/01/2025 01:00 MOTIF: Amex reward fee **873390**2 MOHAMED"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T01:00:00",
+            "externalTrackerIdentifier": "TXN-504ecd34c8a534f5",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 4008.94,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "80a523b7-08cc-4c99-84c4-c84839bee936"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-758117",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T01:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 4008.94,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759118733909032",
+            "cardHolderName": "Lucas Leroy",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 4008.94,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-504ecd34c8a534f5",
+        "exceptionCaseIdentifier": "FR-758117",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "82e246d2-24ee-4dbf-82a3-43bbc7106144"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T01:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7680277519917695236",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759928943605798",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Amelie Lemaire",
+            "payorName": "Amelie Lemaire",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 370610487737 DE: AMELIE LEMAIRE DATE: 15/01/2025 01:00 MOTIF: Amex reward fee **894360**8 LEMAIRE"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T01:00:00",
+            "externalTrackerIdentifier": "TXN-c9212b0aefe7134b",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 5277.01,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "be66a5b4-2789-4315-983a-8969f65c129d"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-193376",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T01:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 5277.01,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759928943605798",
+            "cardHolderName": "Amelie Lemaire",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 5277.01,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-c9212b0aefe7134b",
+        "exceptionCaseIdentifier": "FR-193376",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "9d893a13-a916-4418-be58-3ae187f7c67c"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T01:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7618217126082320973",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759525274308473",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Chloe Sophie",
+            "payorName": "Chloe Sophye",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 101842930203 DE: CHLOE SOPHYE DATE: 15/01/2025 01:00 MOTIF: Amex reward fee **527430**3 SOPHYE"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T01:00:00",
+            "externalTrackerIdentifier": "TXN-513a5902653b707a",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 1136.13,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "658c81dd-634d-44c1-a5c3-f7a3eb6623c2"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-843052",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T01:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 1136.13,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759525274308473",
+            "cardHolderName": "Chloe Sophie",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 1136.13,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-513a5902653b707a",
+        "exceptionCaseIdentifier": "FR-843052",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "eaa75960-684a-4d93-b837-cd71f996b292"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T01:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7657674136974574690",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759649895669380",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Lemaire Nathalie",
+            "payorName": "L. Nathalie",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 402451747952 DE: L. NATHALIE DATE: 15/01/2025 01:00 MOTIF: Amex reward fee **989566**0 NATHALIE"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T01:00:00",
+            "externalTrackerIdentifier": "TXN-1501720547d66040",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 1102.05,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "7017b0aa-993c-4a94-a788-676b6f5a8cf9"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-164628",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T01:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 1102.05,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759649895669380",
+            "cardHolderName": "Lemaire Nathalie",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 1102.05,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-1501720547d66040",
+        "exceptionCaseIdentifier": "FR-164628",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "3f3b7852-3f10-4c15-ae50-bbeade430db1"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T01:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7688926775000750765",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759611329107635",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Younes Andre",
+            "payorName": "MLLE  Younes  Andre",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 671033591177 DE: MLLE  YOUNES  ANDRE DATE: 15/01/2025 01:00 MOTIF: Amex reward fee **132910**5 ANDRE"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T01:00:00",
+            "externalTrackerIdentifier": "TXN-4b5f8eb52e7d5396",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 4220.18,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "cd8aeeea-3cf5-488b-955b-ea0cda447785"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-897197",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T01:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 4220.18,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759611329107635",
+            "cardHolderName": "Younes Andre",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 4220.18,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-4b5f8eb52e7d5396",
+        "exceptionCaseIdentifier": "FR-897197",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "125a7e46-e6a9-4430-947f-4bedf20ff06e"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T01:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7627145441377924096",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759323605728604",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Mercier Muller",
+            "payorName": "Muller Mercier",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 754600108681 DE: MULLER MERCIER DATE: 15/01/2025 02:00 MOTIF: Amex reward fee **360572**4 MERCIER"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T02:00:00",
+            "externalTrackerIdentifier": "TXN-a97198e4f73f707d",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 1129.57,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "51db8d0b-12dc-48a5-90c5-ca5d694596fe"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-801296",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T02:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 1129.57,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759323605728604",
+            "cardHolderName": "Mercier Muller",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 1129.57,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-a97198e4f73f707d",
+        "exceptionCaseIdentifier": "FR-801296",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "c5d3ada5-9684-4e0f-875f-336984ef3cfe"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T02:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7683109003900326414",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759704499189734",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Leila Mercier",
+            "payorName": "Fatou Merxier",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 715556751130 DE: FATOU MERXIER DATE: 15/01/2025 02:00 MOTIF: Amex reward fee **449918**4 MERXIER"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T02:00:00",
+            "externalTrackerIdentifier": "TXN-d745f3fb15cde409",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 2016.98,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "e5f36c43-ce23-44d8-840e-826d626de6d9"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-678406",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T02:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 2016.98,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759704499189734",
+            "cardHolderName": "Leila Mercier",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 2016.98,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-d745f3fb15cde409",
+        "exceptionCaseIdentifier": "FR-678406",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "e97e677f-8472-4498-80d5-7fc395138357"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T02:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7636061853770532108",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759801364526954",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Mohamed Keita",
+            "payorName": "Mohamed Keita",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 893863576597 DE: MOHAMED KEITA DATE: 15/01/2025 02:00 MOTIF: Amex reward fee **136452**4 KEITA"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T02:00:00",
+            "externalTrackerIdentifier": "TXN-543c2bcafa703139",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 1648.56,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "930cab06-c47a-4f39-8cc4-568345f3a32c"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-41896",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T02:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 1648.56,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759801364526954",
+            "cardHolderName": "Mohamed Keita",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 1648.56,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-543c2bcafa703139",
+        "exceptionCaseIdentifier": "FR-41896",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "3b88395e-ef5a-4032-84a2-a293241a2e67"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T02:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7663794677812278368",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759164558300421",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Claire Fontaine",
+            "payorName": "Benali Ndiay",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 954647833452 DE: BENALI NDIAY DATE: 15/01/2025 02:00 MOTIF: Amex reward fee **455830**1 NDIAY"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T02:00:00",
+            "externalTrackerIdentifier": "TXN-c458a3bc4cfd586c",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 590.81,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "da7d9e8c-1bd1-4ece-b79a-757f1fcf0af8"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-775002",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T02:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 590.81,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759164558300421",
+            "cardHolderName": "Claire Fontaine",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 590.81,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-c458a3bc4cfd586c",
+        "exceptionCaseIdentifier": "FR-775002",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "ac6c0aaa-fe34-4c57-b3dc-7884c82d9893"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T02:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7671714149476572961",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759621186981193",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Camille Karim",
+            "payorName": "Camille K.",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 353472658468 DE: CAMILLE K. DATE: 15/01/2025 02:00 MOTIF: Amex reward fee **118698**3 K"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T02:00:00",
+            "externalTrackerIdentifier": "TXN-075c3923916c3527",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 751.6,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "5ce3484c-cced-4f7b-a5c3-3838f647e05c"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-952432",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T02:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 751.6,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759621186981193",
+            "cardHolderName": "Camille Karim",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 751.6,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-075c3923916c3527",
+        "exceptionCaseIdentifier": "FR-952432",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "ff36d51a-72ca-4982-b740-5f6dd27461a1"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T02:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7689527531447438069",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759122952907724",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Martin Colin",
+            "payorName": "Martin-Colin",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 558906242054 DE: MARTIN-COLIN DATE: 15/01/2025 02:00 MOTIF: Amex reward fee **295290**4 COLIN"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T02:00:00",
+            "externalTrackerIdentifier": "TXN-b7c7fd96e442c13e",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 1689.34,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "1412effa-2ee0-49a7-a276-9cc4158d8b2f"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-102833",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T02:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 1689.34,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759122952907724",
+            "cardHolderName": "Martin Colin",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 1689.34,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-b7c7fd96e442c13e",
+        "exceptionCaseIdentifier": "FR-102833",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "0faf7343-792e-4162-a7ce-f245e18e8f14"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T02:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7610184802027740201",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759822203628233",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Nadia Bernard",
+            "payorName": "Pierre Moreau",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 475692485602 DE: PIERRE MOREAU DATE: 15/01/2025 02:00 MOTIF: Amex reward fee **220362**3 MOREAU"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T02:00:00",
+            "externalTrackerIdentifier": "TXN-27f11ac0eef3f243",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 5724.0,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "612a7efd-39fa-4686-8689-b1e3c08021e3"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-390457",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T02:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 5724.0,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759822203628233",
+            "cardHolderName": "Nadia Bernard",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 5724.0,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-27f11ac0eef3f243",
+        "exceptionCaseIdentifier": "FR-390457",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "d4a563a1-22dd-48da-944a-0b5ff014c629"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T02:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7683574704843816316",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759766359626153",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Perrin Diallo",
+            "payorName": "P Diallo",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 832843034391 DE: P DIALLO DATE: 15/01/2025 03:00 MOTIF: Amex reward fee **635962**3 DIALLO"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T03:00:00",
+            "externalTrackerIdentifier": "TXN-26c093c1df1cf343",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 2129.45,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "f330bddc-7958-47aa-ac2f-d5a1d926c852"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-104642",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T03:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 2129.45,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759766359626153",
+            "cardHolderName": "Perrin Diallo",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 2129.45,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-26c093c1df1cf343",
+        "exceptionCaseIdentifier": "FR-104642",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "05c73745-ac95-47cb-819e-4a0ac83afdef"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T03:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7677933036742645654",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759664477687248",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Lefevre Chevalier",
+            "payorName": "Lefevre Chevalier",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 765982551009 DE: LEFEVRE CHEVALIER DATE: 15/01/2025 03:00 MOTIF: Amex reward fee **447768**8 CHEVALIER"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T03:00:00",
+            "externalTrackerIdentifier": "TXN-6feebae4e95ad260",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 4224.01,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "3d82f187-7dd9-4082-8e35-5338ac93d684"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-108027",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T03:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 4224.01,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759664477687248",
+            "cardHolderName": "Lefevre Chevalier",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 4224.01,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-6feebae4e95ad260",
+        "exceptionCaseIdentifier": "FR-108027",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "f4707057-4786-4d4b-ba71-cc7a7ea8fc0b"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T03:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7644559400668574576",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759106585068877",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Mohamed Bernard",
+            "payorName": "MME Mohamed Bernard",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 149846668373 DE: MME MOHAMED BERNARD DATE: 15/01/2025 03:00 MOTIF: Amex reward fee **658506**7 BERNARD"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T03:00:00",
+            "externalTrackerIdentifier": "TXN-cfd8b1730a8bdfa2",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 4362.03,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "42780603-7d00-4a5a-8c9b-bd90effd9864"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-994444",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T03:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 4362.03,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759106585068877",
+            "cardHolderName": "Mohamed Bernard",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 4362.03,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-cfd8b1730a8bdfa2",
+        "exceptionCaseIdentifier": "FR-994444",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "9b812e08-1a5d-4b98-84de-d69e98f0a8d6"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T03:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  },
+  {
+    "request": {
+      "exceptionsRequest": {
+        "exceptionCaseDetailGrp": [
+          {
+            "bankAccountIdentifier": "REDACTED",
+            "custBankAccountIdentifier": "FR7696746023704025319",
+            "currencyCode": "EUR",
+            "customerIdentificationDetails": {
+              "cardMemberAccountNumber": "3759103944899549",
+              "corporateRemitControlAccountNumber": null
+            },
+            "customerName": "Sci Mamadou",
+            "payorName": "Laure Ibrahima",
+            "exceptionRemitInfo": [
+              "/LIB/VIR INST RE 353095832148 DE: LAURE IBRAHIMA DATE: 15/01/2025 04:00 MOTIF: Amex reward fee **394489**9 IBRAHIMA"
+            ],
+            "exceptionRecievedTimestamp": "2025-01-15T04:00:00",
+            "externalTrackerIdentifier": "TXN-4d8cc9c633a2b47b",
+            "instrumentCode": "WIRE",
+            "paymentAmount": 996.47,
+            "paymentDirectionIndicator": "CREDIT",
+            "paymentTypeIdentifier": "PT_OTHER",
+            "processingCountryCode": "FR",
+            "programContext": "PAYMENT",
+            "programId": "FR_SGEN_CAMT_EOD",
+            "rejectReason": "NAME_MISMATCH",
+            "transactionCode": "RRCT",
+            "uniqueMessageIdentifier": "025106e8-c89c-4c6b-999b-671d6fb1e7a1"
+          }
+        ],
+        "sourceSystemCode": "MTCH_ENGINE"
+      }
+    },
+    "resolution": {
+      "data": {
+        "exceptionDetails": {
+          "ccpUserName": "ACE",
+          "exceptionCaseIdentifier": "FR-869333",
+          "exceptionCaseResolvedRsnCode": "DETAILS_RESEARCHTOOLS",
+          "exceptionCaseStatus": "SUCCESS",
+          "exceptionCaseTimestamp": "2025-01-15T04:00:00",
+          "reopeningTransaction": null
+        },
+        "paymentAllocation": [
+          {
+            "allocationAmount": 996.47,
+            "allocationAmtCurrency": "EUR",
+            "cardAccountCategory": "CONSUMER_CARD",
+            "cardAccountNumber": "3759103944899549",
+            "cardHolderName": "Sci Mamadou",
+            "crDrIndicator": "CREDIT"
+          }
+        ],
+        "transactionAmount": 996.47,
+        "transactionCurrency": "EUR",
+        "transactionType": "PAYMENT"
+      },
+      "identity": {
+        "internalPaymentIdentifier": "TXN-4d8cc9c633a2b47b",
+        "exceptionCaseIdentifier": "FR-869333",
+        "matchedPaymentIdentifier": null,
+        "uniqueMessageIdentifier": "af65cae9-f967-4bce-842b-f0752e5cacb2"
+      },
+      "program": "FR_SGEN_CAMT_EOD",
+      "source": "GRIP",
+      "specversion": "1.0",
+      "time": "2025-01-15T04:00:00",
+      "type": "com.aexp.m3.grip.transactionResolution.v1"
+    }
+  }
+]

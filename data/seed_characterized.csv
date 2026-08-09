@@ -1,0 +1,451 @@
+payer_name,account_holder_name,sim_normalized,sim_sorted,surname_match,category
+Y Morel,Younés Morel,0.7893,0.9167,1,cat1_noisy_variant
+Camille Rousseau,Sebastien Cisse,0.4919,0.6361,0,cat2_different
+C. Bernard,Chloe Bernard,0.8744,0.9385,1,cat1_noisy_variant
+Nadia Martin,Thomas Martin,0.719,0.8564,1,cat1_noisy_variant
+ASSO FAURE,Aicha Toure,0.7581,0.7581,0,cat3_junk
+Younes Muller,Laure Muller,0.8141,0.6357,1,cat1_noisy_variant
+Thomas Vincent,Nadia Colin,0.5469,0.5469,0,cat2_different
+M Keita,Mohamed Keita,0.3513,0.8769,1,cat1_noisy_variant
+Nathalie Barbier,Hugo Barbier,0.6597,0.8625,1,cat1_noisy_variant
+Sophie Vincent,Sophie Vincent,1.0,1.0,1,cat1_noisy_variant
+Camille Barbier,Bakary Fontaine,0.5444,0.5968,0,cat2_different
+J. Andre,Jean-Pierre Andre,0.6811,0.8824,1,cat1_noisy_variant
+Antoine Cisse,Antoiné Cisse,1.0,1.0,1,cat1_noisy_variant
+Marie Leroy,Cheikh Gaillard,0.5293,0.4626,0,cat2_different
+Laure Keita,Laure Keita,1.0,1.0,1,cat1_noisy_variant
+Elodie Moreau,Elodie Moreau,1.0,1.0,1,cat1_noisy_variant
+Rachid Bernard,Rachid Bernard,1.0,1.0,1,cat1_noisy_variant
+Sabrina Camara,Laure Ndiaye,0.5873,0.5317,0,cat2_different
+Marie Bernard,Pierre Bernard,0.7258,0.9082,1,cat1_noisy_variant
+Ousmane Keita,Aicha Petit,0.4797,0.4797,0,cat2_different
+Thomas Leroy,Thomas Leroy,1.0,1.0,1,cat1_noisy_variant
+Traore Olivier,Olivier Traore,0.6138,1.0,0,cat1_noisy_variant
+Isabelle Chevalier,Isabélle Chevalier,1.0,1.0,1,cat1_noisy_variant
+A. Robert,Amelie Robert,0.8096,0.8096,1,cat1_noisy_variant
+Julien Toure,Nicolas Toure,0.74,0.74,1,cat1_noisy_variant
+GUERIN SARL,Leila Chevalier,0.5374,0.5374,0,cat3_junk
+S Guerin,Sandriné Guerin,0.5861,0.9067,1,cat1_noisy_variant
+Thomas Durand,Nadia Durand,0.719,0.8564,1,cat1_noisy_variant
+Awa Cisse,Vincent Faure,0.5007,0.5801,0,cat2_different
+Ousmane Dubois,Lucas Dubois,0.8159,0.8895,1,cat1_noisy_variant
+Mariam Lemaire,Jean Ndiaye,0.5372,0.5469,0,cat2_different
+H. Gaillard,Hugo Gaillard,0.9008,0.9538,1,cat1_noisy_variant
+Mariam Barbier,Sophie Keita,0.5246,0.5246,0,cat2_different
+Camille Faure,Camille Faure,1.0,1.0,1,cat1_noisy_variant
+Mohamed Morel,Mohamed Morel,1.0,1.0,1,cat1_noisy_variant
+Sebastien Mercier,Rachid Mercier,0.6342,0.8605,1,cat1_noisy_variant
+Chloe Lemaire,Nicolas Lemaire,0.7992,0.653,1,cat1_noisy_variant
+Laure Ndiaye,Jean Girard,0.673,0.597,0,cat2_different
+Cheikh Perrin,Nadia Perrin,0.6774,0.6774,1,cat2_different
+JEAN-BAPTISTE CHEVALIER,Jean-Baptiste Chevalier,1.0,1.0,1,cat1_noisy_variant
+Camille Chevalier,Cheikh Muller,0.6858,0.6858,0,cat2_different
+ASSO GUERIN,Pierre Thomas,0.3901,0.3901,0,cat3_junk
+Petit Younes,Younes Petit,0.4722,1.0,0,cat1_noisy_variant
+Claire Diallo,Mariam Toure,0.5427,0.5427,0,cat2_different
+M. Cheikh Rousseau,Cheikh Rousseau,1.0,1.0,1,cat1_noisy_variant
+Pierre Thomas,Ibrahima Girard,0.5094,0.6208,0,cat2_different
+ASSO NDIAYE,Lucas Morel,0.5697,0.5697,0,cat3_junk
+Rachid Diallo,Cheikh Keita,0.6538,0.4671,0,cat2_different
+du Pont Chloe,Chloe du Pont,0.4551,1.0,0,cat1_noisy_variant
+Jean Boucher,Jean Boucher,1.0,1.0,1,cat1_noisy_variant
+I Guerin,Isabelle Guerin,0.4611,0.9067,1,cat1_noisy_variant
+Guerin Sandrine,Sandriné Guerin,0.6778,1.0,0,cat1_noisy_variant
+C. Blanc,Chloe Blanc,0.8481,0.9273,1,cat1_noisy_variant
+H. Perrin,Hugo Pérrin,0.9182,0.9182,1,cat1_noisy_variant
+Sebastien Sylla,Sebastien Sylla,1.0,1.0,1,cat1_noisy_variant
+Younes Keita,Younes Keita,1.0,1.0,1,cat1_noisy_variant
+Lucas Petit,Amelie Petit,0.673,0.673,1,cat2_different
+Awa Perrin,Claire Perrin,0.7218,0.7218,1,cat1_noisy_variant
+L Andre,Lucas André,0.8481,0.9273,1,cat1_noisy_variant
+Mariam Sylla,Karim Sylla,0.8475,0.8475,1,cat1_noisy_variant
+N. Muller,Nathalie Muller,0.5056,0.9067,1,cat1_noisy_variant
+O de Saint-Marc,Oliviér de Saint-Marc,0.7943,0.9,1,cat1_noisy_variant
+M. Youssef Blanc,Yousséf Blanc,1.0,1.0,1,cat1_noisy_variant
+Farida Blanc,Mohamed Blanc,0.6774,0.8564,1,cat1_noisy_variant
+Karim Richard,Olivier Thomas,0.5745,0.5745,0,cat2_different
+Rousseau Chloe,Chloe Rousseau,0.7056,1.0,0,cat1_noisy_variant
+OUSMANE ANDRE,Ousmane Andre,1.0,1.0,1,cat1_noisy_variant
+I Petit,Ibrahima Pétit,0.5476,0.5476,1,cat2_different
+Lahrichi Marie-Claire,Marié-Claire Lahrichi,0.8516,1.0,0,cat1_noisy_variant
+Amelie Girard,Karim Faure,0.6297,0.6134,0,cat2_different
+Mare-Claire Richard,Marie-Claire Richard,0.9269,0.9689,1,cat1_noisy_variant
+Jean Bernard,Olivier Boucher,0.5167,0.5833,0,cat2_different
+M. Jean-Baptiste Sylla,Jéan-Baptiste Sylla,1.0,1.0,1,cat1_noisy_variant
+Julien Camara,Sophie Sylla,0.547,0.4402,0,cat2_different
+Leila Camara,Hugo Richard,0.4778,0.3889,0,cat2_different
+LUCAS MOREAU,Lucas Moreau,1.0,1.0,1,cat1_noisy_variant
+Ousmane Lemaire,Jean Lemaire,0.8227,0.7,1,cat1_noisy_variant
+Camille Bernard,Sophie Gaillard,0.5639,0.5492,0,cat2_different
+K. Lefevre,Karim Lefevre,0.8077,0.8077,1,cat1_noisy_variant
+Julien Morel,Karim Robert,0.6111,0.6111,0,cat2_different
+Colin Anne-Sophie,Anne-Sophie Colin,0.7395,1.0,0,cat1_noisy_variant
+L Colin,Léila Colin,0.8052,0.9273,1,cat1_noisy_variant
+Julien Leroy,Julien Leroy,1.0,1.0,1,cat1_noisy_variant
+M. Gaillard,Mohamed Gaillard,0.5,0.9,1,cat1_noisy_variant
+NADIA GUERIN,Nadia Guerin,1.0,1.0,1,cat1_noisy_variant
+Y Diallo,Younes Diallo,0.8846,0.9231,1,cat1_noisy_variant
+Pierre Andre,Olivier Sylla,0.6004,0.4637,0,cat2_different
+A. Blanc,Aicha Blanc,0.7623,0.7623,1,cat1_noisy_variant
+Petit Vincent,Vincént Petit,0.5769,1.0,0,cat1_noisy_variant
+AICHA BARBIER,Aicha Barbier,1.0,1.0,1,cat1_noisy_variant
+Isabelle Richard,Aicha Chevalier,0.6554,0.6554,0,cat2_different
+N. Colin,Nadia Colin,0.8052,0.9273,1,cat1_noisy_variant
+Ousmane Traore,Thomas Traore,0.7258,0.7258,1,cat1_noisy_variant
+KARIM SYLLA,Karim Sylla,1.0,1.0,1,cat1_noisy_variant
+Chloe Cisse,Chloé Cisse,1.0,1.0,1,cat1_noisy_variant
+Marie Toure,Sandrine Fontaine,0.691,0.6076,0,cat2_different
+OLIVIER THOMAS,Olivier Thomas,1.0,1.0,1,cat1_noisy_variant
+Lucas Sylla,Lucas Sylla,1.0,1.0,1,cat1_noisy_variant
+Hugo du Pont,Hugo du Pont,1.0,1.0,1,cat1_noisy_variant
+SCI Boucher,Karim Durand,0.5657,0.5657,0,cat3_junk
+M. Karim Robert,Karim Robért,1.0,1.0,1,cat1_noisy_variant
+le Gall Ibrahima,Ibrahima le Gall,0.5298,1.0,0,cat1_noisy_variant
+Colin Elodie,Elodié Colin,0.6528,1.0,0,cat1_noisy_variant
+Thomas ET FILS SAS,Hugo Lahrichi,0.4872,0.4208,0,cat3_junk
+Lahrichi Mohamed,Mohaméd Lahrichi,0.5,1.0,0,cat1_noisy_variant
+R Sylla,Rachid Sylla,0.7893,0.7893,1,cat1_noisy_variant
+Youssef Perrin,Isabelle Vincent,0.5456,0.4232,0,cat2_different
+THOMAS SARL,Mamadou Keita,0.4797,0.5023,0,cat3_junk
+MERCIER SARL,Lucas Martin,0.5444,0.5444,0,cat3_junk
+T. Keita,Thomas Keita,0.7464,0.9167,1,cat1_noisy_variant
+M. le Gall,Mamadou le Gall,0.4317,0.8667,1,cat1_noisy_variant
+S Mercier,Sébastien Mercier,0.6166,0.9059,1,cat1_noisy_variant
+F. Colin,Fatou Colin,0.8481,0.9273,1,cat1_noisy_variant
+Thomas Leila,Leila Thomas,0.4722,1.0,0,cat1_noisy_variant
+Nathalie Martin,Cheikh Martin,0.7453,0.5731,1,cat1_noisy_variant
+Mariam Sylla,Karim Sylla,0.8475,0.8475,1,cat1_noisy_variant
+SCI Gaillard,Isabelle Fontaine,0.5698,0.5621,0,cat3_junk
+K. Richard,Karim Richard,0.841,0.841,1,cat1_noisy_variant
+Cheikh Richard,Mohamed Fontaine,0.5456,0.5456,0,cat2_different
+C. Thomas,Chloe Thomas,0.825,0.825,1,cat1_noisy_variant
+Jean Faure,Karim Lefevre,0.5615,0.5615,0,cat2_different
+Awa Mercier,Awa Mercier,1.0,1.0,1,cat1_noisy_variant
+CHEIKH LEMAIRE,Cheikh Lemaire,1.0,1.0,1,cat1_noisy_variant
+Jean Pierre Renaud,Jean-Pierre Renaud,1.0,1.0,1,cat1_noisy_variant
+Antoine Muller,Antoiné Muller,1.0,1.0,1,cat1_noisy_variant
+Amelie Chevalier,Camille Chevalier,0.8288,0.8288,1,cat1_noisy_variant
+F Petit,Fatou Petit,0.7623,0.7623,1,cat1_noisy_variant
+Cheikh Colin,Chéikh Colin,1.0,1.0,1,cat1_noisy_variant
+OUSMANE GAILLARD,Ousmané Gaillard,1.0,1.0,1,cat1_noisy_variant
+Aicha Moreau,Ousmane Martin,0.5317,0.6495,0,cat2_different
+Mamadou Diallo,Julien Lemaire,0.4381,0.5079,0,cat2_different
+Moreau ET FILS SAS,Sebastien Benali,0.5231,0.6065,0,cat3_junk
+Pierre-Louis d Pont,Piérre-Louis du Pont,0.99,0.8473,1,cat1_noisy_variant
+Antoine Perrin,Claire Perrin,0.7612,0.7612,1,cat1_noisy_variant
+M. Pierre-Louis Camara,Pierre-Louis Camara,1.0,1.0,1,cat1_noisy_variant
+S. Thomas,Sabrina Thomas,0.7589,0.7589,1,cat1_noisy_variant
+Thomas Cisse,Nicolas Durand,0.4579,0.5397,0,cat2_different
+Lucas u Pont,Lucas du Pont,0.9846,0.9667,1,cat1_noisy_variant
+N. Perrin,Nadia Pérrin,0.825,0.825,1,cat1_noisy_variant
+Fatou Colin,Fatou Colin,1.0,1.0,1,cat1_noisy_variant
+M Muller,Mohamed Muller,0.4921,0.4921,1,cat2_different
+Fatou Girard,Nicolas Faure,0.4671,0.6596,0,cat2_different
+OUSMANE DU PONT,Ousmané du Pont,1.0,1.0,1,cat1_noisy_variant
+MOREL SARL,Antoine Lefevre,0.5444,0.5444,0,cat3_junk
+Jean Lefevre,Sophie Boucher,0.5397,0.4563,0,cat2_different
+Lucas Perrin,Lucas Pérrin,1.0,1.0,1,cat1_noisy_variant
+Claire Lemaire,Clairé Lemaire,1.0,1.0,1,cat1_noisy_variant
+Y Ndiaye,Younes Ndiaye,0.7721,0.9231,1,cat1_noisy_variant
+ROUSSEAU SARL,Julien Dubois,0.5231,0.5299,0,cat3_junk
+N Benali,Nadia Benali,0.7875,0.9333,1,cat1_noisy_variant
+Maram Traore,Mariam Traoré,0.9821,0.9821,1,cat1_noisy_variant
+Faure Nathalie,Nathalie Faure,0.7359,1.0,0,cat1_noisy_variant
+M. Farida Chevalier,Farida Chevalier,1.0,1.0,1,cat1_noisy_variant
+Hugo de Villiers,Hugo de Villiers,1.0,1.0,1,cat1_noisy_variant
+Jean-Baptste Durand,Jéan-Baptiste Durand,0.99,0.99,1,cat1_noisy_variant
+Martin ET FILS SAS,Sophie Petit,0.5,0.5622,0,cat3_junk
+Hugo Dubois,Laure Leroy,0.5152,0.5152,0,cat2_different
+Farida Cisse,Ibrahima Robert,0.5881,0.5222,0,cat2_different
+Leila Thomas,Ibrahima Leroy,0.621,0.621,0,cat2_different
+Diallo Claire,Clairé Diallo,0.5971,1.0,0,cat1_noisy_variant
+ASSO DUBOIS,Farida Moreau,0.4738,0.4738,0,cat3_junk
+Chloe Blanc,Chloe Blanc,1.0,1.0,1,cat1_noisy_variant
+Ousmane Boucher,Ousmane Boucher,1.0,1.0,1,cat1_noisy_variant
+Aicha Boucher,Aicha Boucher,1.0,1.0,1,cat1_noisy_variant
+Cheikh Andre,Youssef Traore,0.5246,0.5246,0,cat2_different
+M. Antoine Blanc,Antoine Blanc,1.0,1.0,1,cat1_noisy_variant
+PIERRE KEITA,Piérre Keita,1.0,1.0,1,cat1_noisy_variant
+M. Jean Robert,Jean Robert,1.0,1.0,1,cat1_noisy_variant
+Antoine Lahrichi,Amelie Keita,0.5308,0.5308,0,cat2_different
+M. Younes Colin,Younes Colin,1.0,1.0,1,cat1_noisy_variant
+Amelie Vncent,Amelie Vincent,0.9857,0.9857,0,cat1_noisy_variant
+N Lefevre,Nadia Lefevre,0.9077,0.9385,1,cat1_noisy_variant
+Camille Mercier,Camille Mercier,1.0,1.0,1,cat1_noisy_variant
+Antoine Fontaine,Olivier Fontaine,0.7222,0.7614,1,cat1_noisy_variant
+Julien Andre,Sebastien Durand,0.6597,0.7194,0,cat2_different
+M Chevalier,Mamadou Chevalier,0.4466,0.9059,1,cat1_noisy_variant
+Elodie Petit,Farida Dubois,0.4637,0.5338,0,cat2_different
+Nadia Ndiaye,Olivier Guerin,0.4563,0.5246,0,cat2_different
+Dubois ET FILS SAS,Chloe Barbier,0.4208,0.4872,0,cat3_junk
+Mamadou Gaillard,Mamadou Gaillard,1.0,1.0,1,cat1_noisy_variant
+Mohamed Mercier,Ousmane Faure,0.5731,0.5731,0,cat2_different
+S. Cisse,Sophié Cisse,0.7893,0.9167,1,cat1_noisy_variant
+MOHAMED LE GALL,Mohamed le Gall,1.0,1.0,1,cat1_noisy_variant
+Sophie Muller,Julien Durand,0.5897,0.5897,0,cat2_different
+Aica Camara,Aicha Camara,0.9806,0.9806,1,cat1_noisy_variant
+O. Bernard,Oliviér Bernard,0.78,0.92,1,cat1_noisy_variant
+Nadia Dubois,Nadia Dubois,1.0,1.0,1,cat1_noisy_variant
+M. Robert,Mariam Robert,0.4957,0.4957,1,cat2_different
+Sebastien Guerin,Mariam Guerin,0.6405,0.851,1,cat1_noisy_variant
+Mamadou Bernard,Julien Bernard,0.6735,0.8486,1,cat1_noisy_variant
+Ousmane Toure,Youssef Vincent,0.6329,0.6208,0,cat2_different
+Ousmane Lemaire,Amelie Traore,0.653,0.7386,0,cat2_different
+J Martin,Jean-Baptiste Martin,0.5722,0.5722,1,cat2_different
+MAMADOU BLANC,Mamadou Blanc,1.0,1.0,1,cat1_noisy_variant
+PERRIN SARL,Karim Cisse,0.5758,0.5859,0,cat3_junk
+Vincent Robert,Awa Traore,0.5651,0.5095,0,cat2_different
+Olivier Diallo,Lucas Cisse,0.4665,0.3846,0,cat2_different
+Pierre Dubois,Jean Dubois,0.7809,0.8685,1,cat1_noisy_variant
+Traore Jean-Pierre,Jean-Pierre Traore,0.8009,1.0,0,cat1_noisy_variant
+Karim Toure,Karim Toure,1.0,1.0,1,cat1_noisy_variant
+Robert Sandrine,Sandrine Robert,0.5492,1.0,0,cat1_noisy_variant
+Chloe Durand,Chloé Durand,1.0,1.0,1,cat1_noisy_variant
+Cheikh Camara,Cheikh Camara,1.0,1.0,1,cat1_noisy_variant
+Jean Thomas,Sabrina Faure,0.4738,0.4797,0,cat2_different
+Moreau ET FILS SAS,Bakary Blanc,0.4981,0.4352,0,cat3_junk
+Isabelle Toure,Claire Faure,0.621,0.621,0,cat2_different
+Youssef Thomas,Chloe Thomas,0.7976,0.5794,1,cat1_noisy_variant
+Lucas Petit,Lucas Petit,1.0,1.0,1,cat1_noisy_variant
+C. de Villiers,Claire de Villiers,0.8013,0.78,1,cat1_noisy_variant
+SCI Petit,Olivier Andre,0.5007,0.5007,0,cat3_junk
+L. Dubois,Lucas Dubois,0.7875,0.9333,1,cat1_noisy_variant
+Sophie Traore,Isabelle Traore,0.6786,0.6786,1,cat2_different
+Younes Moreau,Nathalie Moreau,0.7641,0.8585,1,cat1_noisy_variant
+H Thomas,Hugo Thomas,0.8432,0.8432,1,cat1_noisy_variant
+F. Dubois,Farida Dubois,0.8096,0.9231,1,cat1_noisy_variant
+Antoine Thomas,Rachid Thomas,0.7043,0.7043,1,cat1_noisy_variant
+Sabrina Boucher,Nicolas Boucher,0.7833,0.8867,1,cat1_noisy_variant
+Mohamed Muller,Nadia Mercier,0.5366,0.4473,0,cat2_different
+M. Ousmane Boucher,Ousmané Boucher,1.0,1.0,1,cat1_noisy_variant
+Bakary Lahrichi,Chloe Girard,0.4667,0.4667,0,cat2_different
+Chloe Moreau,Pierre Moreau,0.6357,0.5338,1,cat2_different
+F. la Croix,Farida la Croix,0.81,0.9167,1,cat1_noisy_variant
+ASSO CISSE,Rachid Thomas,0.5615,0.5615,0,cat3_junk
+Mohamed Chevalier,Ibrahima Chevalier,0.7521,0.882,1,cat1_noisy_variant
+Faure ET FILS SAS,Vincent Vincent,0.4092,0.4758,0,cat3_junk
+Farida Muller,Farida Mullér,1.0,1.0,1,cat1_noisy_variant
+Laure Benali,Sebastien Girard,0.5972,0.5784,0,cat2_different
+Jean Perrin,Rachid Perrin,0.6976,0.5821,1,cat2_different
+Chloe Rousseau,Mamadou Vincent,0.4341,0.4341,0,cat2_different
+Camille Faure,Olivier Faure,0.6838,0.5495,1,cat2_different
+LUCAS BARBIER,Lucas Barbier,1.0,1.0,1,cat1_noisy_variant
+ASSO GIRARD,Olivier Morel,0.5464,0.5464,0,cat3_junk
+Blanc ET FILS SAS,Amelie Andre,0.451,0.451,0,cat3_junk
+Marie du Pont,Marie du Pont,1.0,1.0,1,cat1_noisy_variant
+Nadia Benali,Jean Vincent,0.5,0.5556,0,cat2_different
+Ousmane Vincent,Pierre Mercier,0.4984,0.4968,0,cat2_different
+Karim Richard,Julien Sylla,0.4936,0.4936,0,cat2_different
+Lahrichi Mohamed,Mohamed Lahrichi,0.5,1.0,0,cat1_noisy_variant
+FONTAINE SARL,Youssef Dubois,0.4473,0.5139,0,cat3_junk
+Isabelle Guerin,Isabélle Guerin,1.0,1.0,1,cat1_noisy_variant
+Fatou Traore,Younes Girard,0.6538,0.5427,0,cat2_different
+Mamadou Guerin,Mariam Toure,0.6865,0.6468,0,cat2_different
+AICHA NDIAYE,Aicha Ndiayé,1.0,1.0,1,cat1_noisy_variant
+Cheikh Keita,Chéikh Keita,1.0,1.0,1,cat1_noisy_variant
+Claire Cisse,Claire Cisse,1.0,1.0,1,cat1_noisy_variant
+Cisse Mamadou,Mamadou Cisse,0.3761,1.0,0,cat1_noisy_variant
+Ibrahima Perrin,Ousmane Perrin,0.6735,0.6735,1,cat2_different
+L Lahrichi,Lauré Lahrichi,0.8543,0.8114,1,cat1_noisy_variant
+THOMAS CISSE,Thomas Cisse,1.0,1.0,1,cat1_noisy_variant
+Mariam Keita,Lucas Camara,0.5444,0.5556,0,cat2_different
+O. Barbier,Oliviér Barbier,0.78,0.92,1,cat1_noisy_variant
+OLIVIER PERRIN,Oliviér Perrin,1.0,1.0,1,cat1_noisy_variant
+Awa Dubois,Awa Dubois,1.0,1.0,1,cat1_noisy_variant
+N. Thomas,Nadia Thomas,0.7875,0.7875,1,cat1_noisy_variant
+Bakary Durand,Bakary Durand,1.0,1.0,1,cat1_noisy_variant
+YOUNES DURAND,Younés Durand,1.0,1.0,1,cat1_noisy_variant
+M. Marie Leroy,Marie Leroy,1.0,1.0,1,cat1_noisy_variant
+L. Colin,Léila Colin,0.8052,0.9273,1,cat1_noisy_variant
+Vincent Hugo,Hugo Vincent,0.6111,1.0,0,cat1_noisy_variant
+Olivier Vincent,Mamadou Colin,0.506,0.506,0,cat2_different
+Cisse Anne-Sophie,Anne-Sophie Cisse,0.7395,1.0,0,cat1_noisy_variant
+Keita Amelie,Amélie Keita,0.6528,1.0,0,cat1_noisy_variant
+P. Barbier,Pierre Barbier,0.7929,0.9286,1,cat1_noisy_variant
+M. Marie Gaillard,Marie Gaillard,1.0,1.0,1,cat1_noisy_variant
+Y Lemaire,Younés Lemaire,0.7595,0.9286,1,cat1_noisy_variant
+Lucas Perrin,Rachid Perrin,0.7771,0.5338,1,cat1_noisy_variant
+SCI Lefevre,Sebastien Robert,0.6437,0.529,0,cat3_junk
+Laure Diallo,Elodie Andre,0.5556,0.5,0,cat2_different
+Sabrina Guerin,Amelie Fontaine,0.6183,0.6079,0,cat2_different
+Thomas Traore,Aicha Lahrichi,0.4473,0.4473,0,cat2_different
+Camille Guerin,Chloe Guerin,0.8643,0.8643,1,cat1_noisy_variant
+NADIA LA CROIX,Nadia la Croix,1.0,1.0,1,cat1_noisy_variant
+LUCAS ANDRE,Lucas Andre,1.0,1.0,1,cat1_noisy_variant
+M Gaillard,Mamadou Gaillard,0.5,0.9,1,cat1_noisy_variant
+Julien Faure,Julien Faure,1.0,1.0,1,cat1_noisy_variant
+Cheikh Leroy,Cheikh Leroy,1.0,1.0,1,cat1_noisy_variant
+Nathalie Fontaine,Sandrine Cisse,0.5973,0.5557,0,cat2_different
+Chloe Andre,Ousmane Andre,0.6976,0.8685,1,cat1_noisy_variant
+Diallo Younes,Younés Diallo,0.4872,1.0,0,cat1_noisy_variant
+Fatou Lahrichi,Isabelle Lahrichi,0.7342,0.7342,1,cat1_noisy_variant
+SCI Colin,Awa Leroy,0.4444,0.3148,0,cat3_junk
+Sophie Benali,Chloe Benali,0.8342,0.9005,1,cat1_noisy_variant
+Mare Martin,Marie Martin,0.9806,0.9806,1,cat1_noisy_variant
+C Diallo,Cheikh Diallo,0.8471,0.8471,1,cat1_noisy_variant
+Lemaire ET FILS SAS,Karim Lemaire,0.6318,0.6109,0,cat3_junk
+Nathalie Fontaine,Farida Moreau,0.5548,0.5703,0,cat2_different
+Lefevre ET FILS SAS,Sophie Martin,0.4159,0.4826,0,cat3_junk
+Elodie Petit,Karim Andre,0.399,0.399,0,cat2_different
+Awa Rousseau,Antoine Muller,0.4579,0.4579,0,cat2_different
+Richard ET FILS SAS,Younes Morel,0.4313,0.4266,0,cat3_junk
+M. Anne-Sophie de Saint-Marc,Anné-Sophie de Saint-Marc,1.0,1.0,1,cat1_noisy_variant
+ASSO BENALI,Bakary Toure,0.5152,0.5152,0,cat3_junk
+Isabelle Andre,Isabélle Andre,1.0,1.0,1,cat1_noisy_variant
+Isabelle Benali,Pierre Girard,0.565,0.565,0,cat2_different
+Hugo Gaillard,Sophie Muller,0.5971,0.5855,0,cat2_different
+YOUSSEF MOREAU,Youssef Moreau,1.0,1.0,1,cat1_noisy_variant
+Mohamed de Saint-Marc,Mohamed de Saint-Marc,1.0,1.0,1,cat1_noisy_variant
+Martin Karim,Karim Martin,0.6852,1.0,0,cat1_noisy_variant
+Cheikh Blanc,Cheikh Blanc,1.0,1.0,1,cat1_noisy_variant
+Julien Mercier,Ibrahima Keita,0.4381,0.4381,0,cat2_different
+P Leroy,Pierre Leroy,0.7893,0.9167,1,cat1_noisy_variant
+Aicha Dubois,Lucas Ndiaye,0.5,0.5,0,cat2_different
+Rachid la Croix,Rachid la Croix,1.0,1.0,1,cat1_noisy_variant
+C Mercier,Claire Mercier,0.7929,0.7929,1,cat1_noisy_variant
+Thomas Durand,Leila Dubois,0.547,0.547,0,cat2_different
+Farida du Pont,Farida du Pont,1.0,1.0,1,cat1_noisy_variant
+M. Sophie Lemaire,Sophié Lemaire,1.0,1.0,1,cat1_noisy_variant
+Sandrine Toure,Sandrine Andre,0.9143,0.7056,0,cat1_noisy_variant
+SABRINA MERCIER,Sabrina Mércier,1.0,1.0,1,cat1_noisy_variant
+Jean Boucher,Farida Boucher,0.7976,0.8786,1,cat1_noisy_variant
+Martin Laure,Laure Martin,0.6111,1.0,0,cat1_noisy_variant
+Karim Petit,Antoine Petit,0.7392,0.7392,1,cat1_noisy_variant
+Sebastien Petit,Sebastien Petit,1.0,1.0,1,cat1_noisy_variant
+Isabelle Colin,Awa Rousseau,0.4579,0.5246,0,cat2_different
+O. de Saint-Marc,Ousmane de Saint-Marc,0.7943,0.9,1,cat1_noisy_variant
+Richard Fatou,Fatou Richard,0.4551,1.0,0,cat1_noisy_variant
+Julien Durand,Marie Durand,0.703,0.8885,1,cat1_noisy_variant
+I Muller,Isabelle Muller,0.5056,0.5056,1,cat2_different
+Morel Rachid,Rachid Morél,0.5,1.0,0,cat1_noisy_variant
+Younes Camara,Farida Benali,0.4551,0.4551,0,cat2_different
+Nathalie Durand,Nathalié Durand,1.0,1.0,1,cat1_noisy_variant
+Bernard Sebastien,Sebastien Bernard,0.6373,1.0,0,cat1_noisy_variant
+ANTOINE RICHARD,Antoine Richard,1.0,1.0,1,cat1_noisy_variant
+Claire Andre,Antoine Morel,0.6596,0.6357,0,cat2_different
+Mohamed Dubois,Fatou Dubois,0.7235,0.8563,1,cat1_noisy_variant
+N Morel,Nicolas Morel,0.5531,0.9077,1,cat1_noisy_variant
+Jean Lahrichi,Nadia Lahrichi,0.7258,0.7258,1,cat1_noisy_variant
+Thomas Boucher,Rachid Ndiaye,0.4478,0.4634,0,cat2_different
+ISABELLE SYLLA,Isabelle Sylla,1.0,1.0,1,cat1_noisy_variant
+M Lahrichi,Mariam Lahrichi,0.6528,0.9067,1,cat1_noisy_variant
+AICHA MULLER,Aicha Muller,1.0,1.0,1,cat1_noisy_variant
+Sabrina Boucher,Sabrina Bouchér,1.0,1.0,1,cat1_noisy_variant
+Guerin Thomas,Thomas Guerin,0.3846,1.0,0,cat1_noisy_variant
+JEAN-PIERRE CISSE,Jean-Pierre Cisse,1.0,1.0,1,cat1_noisy_variant
+Sarina Thomas,Sabrina Thomas,0.981,0.981,1,cat1_noisy_variant
+Olivier Guerin,Amelie Cisse,0.5873,0.5873,0,cat2_different
+Nicolas Bernard,Awa Blanc,0.6053,0.4963,0,cat2_different
+Moreau Thomas,Thomas Moréau,0.5971,1.0,0,cat1_noisy_variant
+Antoine Toure,Mariam Renaud,0.5971,0.5971,0,cat2_different
+ASSO ANDRE,Nadia Lemaire,0.5761,0.5615,0,cat3_junk
+Amelie Toure,Mohamed Girard,0.5317,0.5992,0,cat2_different
+ANNE-SOPHIE GAILLARD,Anne-Sophie Gaillard,1.0,1.0,1,cat1_noisy_variant
+A Camara,Aicha Camara,0.7875,0.7875,1,cat1_noisy_variant
+O. Robert,Ousmané Robert,0.7964,0.7964,1,cat1_noisy_variant
+L. la Croix,Leila la Croix,0.8543,0.9273,1,cat1_noisy_variant
+Ousmane Boucher,Mamadou Boucher,0.8111,0.8867,1,cat1_noisy_variant
+Lucas Dubois,Cheikh Boucher,0.5246,0.4579,0,cat2_different
+Andre Lucas,Lucas Andre,0.5152,1.0,0,cat1_noisy_variant
+Awa Barbier,Cheikh Bernard,0.5693,0.6169,0,cat2_different
+Fatou Moreau,Fatou Moreau,1.0,1.0,1,cat1_noisy_variant
+Dubois Chloe,Chloe Dubois,0.5,1.0,0,cat1_noisy_variant
+N Faure,Nadia Fauré,0.8481,0.9273,1,cat1_noisy_variant
+GUERIN SARL,Ousmane Muller,0.6412,0.658,0,cat3_junk
+ASSO COLIN,Mamadou Moreau,0.5619,0.5619,0,cat3_junk
+Mohamed Perrin,Mohaméd Perrin,1.0,1.0,1,cat1_noisy_variant
+ASSO CHEVALIER,Rachid Renaud,0.5366,0.5366,0,cat3_junk
+Youssef Guerin,Lucas Vincent,0.5189,0.5189,0,cat2_different
+Claire de Saint-Mar,Clairé de Saint-Marc,0.99,0.9882,0,cat1_noisy_variant
+Traore Sandrine,Sandriné Traore,0.6593,1.0,0,cat1_noisy_variant
+Rachid Bernard,Rachid Bérnard,1.0,1.0,1,cat1_noisy_variant
+BARBIER SARL,Rachid Keita,0.5556,0.5556,0,cat3_junk
+Hugo Boucher,Hugo Boucher,1.0,1.0,1,cat1_noisy_variant
+Isabelle Cisse,Isabelle Cisse,1.0,1.0,1,cat1_noisy_variant
+Mamadou Colin,Julien Colin,0.612,0.8244,1,cat1_noisy_variant
+Ousmane Cisse,Sebastien Colin,0.616,0.6786,0,cat2_different
+Elodie Traoe,Elodie Traore,0.9846,0.9846,0,cat1_noisy_variant
+Julien Muller,Pierre Muller,0.7949,0.6447,1,cat1_noisy_variant
+Sandrine Dubois,Younes Dubois,0.6786,0.8672,1,cat1_noisy_variant
+Nadia Sylla,Thomas Guerin,0.3901,0.4738,0,cat2_different
+Aicha Boucher,Farida Faure,0.6596,0.6596,0,cat2_different
+Cheikh Rnaud,Cheikh Renaud,0.9846,0.9846,0,cat1_noisy_variant
+MOHAMED FAURE,Mohamed Faure,1.0,1.0,1,cat1_noisy_variant
+J Colin,Jean-Baptiste Colin,0.5107,0.4637,1,cat2_different
+Lucas Sylla,Lucas Sylla,1.0,1.0,1,cat1_noisy_variant
+CAMILLE LAHRICHI,Camille Lahrichi,1.0,1.0,1,cat1_noisy_variant
+FARIDA MARTIN,Farida Martin,1.0,1.0,1,cat1_noisy_variant
+A. du Pont,Awa du Pont,0.9455,0.925,1,cat1_noisy_variant
+Oliver Cisse,Oliviér Cisse,0.9513,0.9846,1,cat1_noisy_variant
+C Chevalier,Chloe Chevalier,0.8109,0.8255,1,cat1_noisy_variant
+Andre Pierre,Pierre Andre,0.627,1.0,0,cat1_noisy_variant
+Martin Elodie,Elodie Martin,0.4551,1.0,0,cat1_noisy_variant
+Mariam Andre,Lucas Sylla,0.5076,0.5076,0,cat2_different
+M. Pierre-Louis Camara,Piérre-Louis Camara,1.0,1.0,1,cat1_noisy_variant
+Niolas de Saint-Marc,Nicolas de Saint-Marc,0.9873,0.9889,1,cat1_noisy_variant
+Pierre-Louis Barbier,Piérre-Louis Barbier,1.0,1.0,1,cat1_noisy_variant
+M. Pierre la Croix,Pierre la Croix,1.0,1.0,1,cat1_noisy_variant
+Thomas Muller,Thomas Muller,1.0,1.0,1,cat1_noisy_variant
+Rousseau Hugo,Hugo Rousseau,0.7128,1.0,0,cat1_noisy_variant
+M. Mamadou Dubois,Mamadou Dubois,1.0,1.0,1,cat1_noisy_variant
+Blanc Younes,Younes Blanc,0.5,1.0,0,cat1_noisy_variant
+N Andre,Nathalié Andre,0.5476,0.9,1,cat1_noisy_variant
+S. Ndiaye,Sophié Ndiaye,0.7721,0.9231,1,cat1_noisy_variant
+Chloe Dubois,Awa Dubois,0.6659,0.6659,1,cat2_different
+Mohamed Dubois,Claire Leroy,0.5397,0.4563,0,cat2_different
+Karim Dubois,Ousmane Dubois,0.7235,0.8563,1,cat1_noisy_variant
+Nicola Keita,Nicolas Keita,0.9846,0.9846,1,cat1_noisy_variant
+N. Moreau,Nicolas Moréau,0.7589,0.9143,1,cat1_noisy_variant
+Leila Toure,Younes Traore,0.6297,0.5821,0,cat2_different
+N. de Saint-Marc,Nathalie de Saint-Marc,0.7845,0.8763,1,cat1_noisy_variant
+Benali Mohamed,Mohaméd Benali,0.4524,1.0,0,cat1_noisy_variant
+KEITA SARL,Thomas Cisse,0.4944,0.5889,0,cat3_junk
+H Martin,Hugo Martin,0.9182,0.9182,1,cat1_noisy_variant
+SCI Petit,Sophie Faure,0.5241,0.5926,0,cat3_junk
+M Lahrichi,Mohaméd Lahrichi,0.5,0.9,1,cat1_noisy_variant
+la Croix Youssef,Youssef la Croix,0.4167,1.0,0,cat1_noisy_variant
+J Richard,Julien Richard,0.8595,0.8595,1,cat1_noisy_variant
+SCI Blanc,Sabrina Mercier,0.6529,0.487,0,cat3_junk
+M. Nadia Keita,Nadia Keita,1.0,1.0,1,cat1_noisy_variant
+Keita Bakary,Bakary Keita,0.5556,1.0,0,cat1_noisy_variant
+Vincent Petit,Vincént Petit,1.0,1.0,1,cat1_noisy_variant
+Lucas Lahrichi,Farida Lahrichi,0.7603,0.6365,1,cat1_noisy_variant
+Renaud Anne-Sophie,Anne-Sophie Renaud,0.7333,1.0,0,cat1_noisy_variant
+Ibraima Cisse,Ibrahima Cissé,0.9857,0.9857,1,cat1_noisy_variant
+Aicha Ndiay,Aicha Ndiaye,0.9833,0.9833,0,cat1_noisy_variant
+S. Benali,Sebastien Benali,0.5972,0.9,1,cat1_noisy_variant
+Pierre Bernard,Nicolas Muller,0.4381,0.5048,0,cat2_different
+NICOLAS MOREAU,Nicolas Moreau,1.0,1.0,1,cat1_noisy_variant
+Sophie Richard,Lucas Camara,0.5246,0.5246,0,cat2_different
+Sylla ET FILS SAS,Karim Traore,0.5065,0.4395,0,cat3_junk
+Antoine Renaud,Antoine Rousseau,0.9048,0.9048,0,cat1_noisy_variant
+Girard Karim,Karim Girard,0.6528,1.0,0,cat1_noisy_variant
+Antoine Gaillard,Antoiné Gaillard,1.0,1.0,1,cat1_noisy_variant
+Lela Traore,Leila Traore,0.9778,0.9778,1,cat1_noisy_variant
+Thomas Rousseau,Thomas Rousseau,1.0,1.0,1,cat1_noisy_variant
+Vincent Lemaire,Chloe Colin,0.5374,0.5374,0,cat2_different
+S Girard,Sabrina Girard,0.7964,0.9143,1,cat1_noisy_variant
+Olivier Renaud,Laure Renaud,0.8159,0.8159,1,cat1_noisy_variant
+Benali Cheikh,Chéikh Benali,0.5855,1.0,0,cat1_noisy_variant
+M. Ibrahima Dubois,Ibrahima Dubois,1.0,1.0,1,cat1_noisy_variant
+Amelie Guerin,Sebastien Colin,0.5731,0.5255,0,cat2_different
+Lila Boucher,Leila Boucher,0.9769,0.9846,1,cat1_noisy_variant
+BENALI SARL,Nicolas Petit,0.5579,0.5579,0,cat3_junk
+Hugo Lefevr,Hugo Lefevre,0.9833,0.9833,0,cat1_noisy_variant
+Benali ET FILS SAS,Amelie Muller,0.5472,0.5472,0,cat3_junk
+Ibrahima Lahrichi,Ibrahima Lahrichi,1.0,1.0,1,cat1_noisy_variant
+la Croix Awa,Awa la Croix,0.7222,1.0,0,cat1_noisy_variant
+Robert Olivier,Olivier Robert,0.6878,1.0,0,cat1_noisy_variant
+M. Nadia la Croix,Nadia la Croix,1.0,1.0,1,cat1_noisy_variant
+MARIE-CLAIRE PETIT,Marie-Claire Petit,1.0,1.0,1,cat1_noisy_variant
+Nadia Andre,Nadia Andre,1.0,1.0,1,cat1_noisy_variant
+Jean Guein,Jean Guerin,0.9818,0.9788,0,cat1_noisy_variant
+Y. du Pont,Yousséf du Pont,0.78,0.9,1,cat1_noisy_variant
+le Gall Leila,Léila le Gall,0.8452,1.0,0,cat1_noisy_variant
+F. Vincent,Farida Vincent,0.8595,0.8595,1,cat1_noisy_variant
+R Muller,Rachid Mullér,0.8846,0.9231,1,cat1_noisy_variant
+Jean Sylla,Bakary Sylla,0.7135,0.7135,1,cat1_noisy_variant
+Lucas Blanc,Nicolas Blanc,0.8594,0.9157,1,cat1_noisy_variant
+Renaud Leila,Leila Renaud,0.6111,1.0,0,cat1_noisy_variant
+Nathalie Lahrichi,Hugo Barbier,0.451,0.4369,0,cat2_different
+Sandrine Blanc,Leila Vincent,0.5366,0.6039,0,cat2_different

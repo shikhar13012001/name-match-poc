@@ -1,0 +1,472 @@
+{
+  "config": {
+    "n_accounts": 1200,
+    "n_months": 18,
+    "trust_promotion_threshold": 3,
+    "T_upper": 0.9,
+    "T_lower": 0.4,
+    "holdout_corruption_families": [
+      "phonetic_substitute"
+    ]
+  },
+  "fs_test": {
+    "roc_auc": 0.9913047831914736,
+    "pr_auc": 0.9846543676281141,
+    "precision": 0.9917605053556715,
+    "recall": 0.9495135419405732,
+    "f1": 0.9701773240193444,
+    "brier": 0.014519684935161668,
+    "ece": 0.004179126530814519,
+    "n": 13485,
+    "n_positive": 3803,
+    "threshold": 0.9,
+    "n_auto_approved": 3641,
+    "precision_at_auto_approve": 0.9917605053556715
+  },
+  "ml_test": {
+    "roc_auc": 0.9998265511148281,
+    "pr_auc": 0.999516524280098,
+    "precision": 0.9978540772532188,
+    "recall": 0.9781751249013937,
+    "f1": 0.9879166113397955,
+    "brier": 0.0031670214381567525,
+    "ece": 0.0019798755690912475,
+    "n": 13485,
+    "n_positive": 3803,
+    "threshold": 0.9,
+    "n_auto_approved": 3728,
+    "precision_at_auto_approve": 0.9978540772532188
+  },
+  "reliability_ml_test": [
+    {
+      "bin_lower": 0.0,
+      "bin_upper": 0.1,
+      "n": 9627,
+      "mean_predicted": 0.0008,
+      "observed_rate": 0.0007
+    },
+    {
+      "bin_lower": 0.1,
+      "bin_upper": 0.2,
+      "n": 25,
+      "mean_predicted": 0.1474,
+      "observed_rate": 0.24
+    },
+    {
+      "bin_lower": 0.2,
+      "bin_upper": 0.3,
+      "n": 14,
+      "mean_predicted": 0.2438,
+      "observed_rate": 0.2857
+    },
+    {
+      "bin_lower": 0.3,
+      "bin_upper": 0.4,
+      "n": 10,
+      "mean_predicted": 0.3404,
+      "observed_rate": 0.9
+    },
+    {
+      "bin_lower": 0.4,
+      "bin_upper": 0.5,
+      "n": 8,
+      "mean_predicted": 0.456,
+      "observed_rate": 0.625
+    },
+    {
+      "bin_lower": 0.5,
+      "bin_upper": 0.6,
+      "n": 8,
+      "mean_predicted": 0.5614,
+      "observed_rate": 0.625
+    },
+    {
+      "bin_lower": 0.6,
+      "bin_upper": 0.7,
+      "n": 15,
+      "mean_predicted": 0.6552,
+      "observed_rate": 0.4667
+    },
+    {
+      "bin_lower": 0.7,
+      "bin_upper": 0.8,
+      "n": 11,
+      "mean_predicted": 0.7663,
+      "observed_rate": 0.9091
+    },
+    {
+      "bin_lower": 0.8,
+      "bin_upper": 0.9,
+      "n": 39,
+      "mean_predicted": 0.8574,
+      "observed_rate": 0.7692
+    },
+    {
+      "bin_lower": 0.9,
+      "bin_upper": 1.0,
+      "n": 3728,
+      "mean_predicted": 0.9957,
+      "observed_rate": 0.9979
+    }
+  ],
+  "reliability_fs_test": [
+    {
+      "bin_lower": 0.0,
+      "bin_upper": 0.1,
+      "n": 9252,
+      "mean_predicted": 0.0057,
+      "observed_rate": 0.0077
+    },
+    {
+      "bin_lower": 0.2,
+      "bin_upper": 0.3,
+      "n": 591,
+      "mean_predicted": 0.2276,
+      "observed_rate": 0.2047
+    },
+    {
+      "bin_lower": 0.3,
+      "bin_upper": 0.4,
+      "n": 1,
+      "mean_predicted": 0.3235,
+      "observed_rate": 0.0
+    },
+    {
+      "bin_lower": 0.9,
+      "bin_upper": 1.0,
+      "n": 3641,
+      "mean_predicted": 0.9852,
+      "observed_rate": 0.9918
+    }
+  ],
+  "n_disagreements_test": 185,
+  "fs_holdout_family": {
+    "roc_auc": 0.978033933938304,
+    "pr_auc": 0.9653287530759741,
+    "precision": 1.0,
+    "recall": 0.8628912071535022,
+    "f1": 0.9264,
+    "brier": 0.029209324306413917,
+    "ece": 0.03710238870228259,
+    "n": 2412,
+    "n_positive": 671,
+    "threshold": 0.9,
+    "n_auto_approved": 579,
+    "precision_at_auto_approve": 1.0
+  },
+  "ml_holdout_family": {
+    "roc_auc": 0.9996306317951124,
+    "pr_auc": 0.9991263575181536,
+    "precision": 1.0,
+    "recall": 0.9076005961251863,
+    "f1": 0.9515625,
+    "brier": 0.011489243442144121,
+    "ece": 0.015320831691811388,
+    "n": 2412,
+    "n_positive": 671,
+    "threshold": 0.9,
+    "n_auto_approved": 609,
+    "precision_at_auto_approve": 1.0
+  },
+  "fs_valid": {
+    "roc_auc": 0.9930002859966235,
+    "pr_auc": 0.9860296384411009,
+    "precision": 0.9943149516770893,
+    "recall": 0.9526143790849673,
+    "f1": 0.9730180806675939,
+    "brier": 0.01292911853992829,
+    "ece": 0.00293718839194829,
+    "n": 12859,
+    "n_positive": 3672,
+    "threshold": 0.9,
+    "n_auto_approved": 3518,
+    "precision_at_auto_approve": 0.9943149516770893
+  },
+  "ml_valid": {
+    "roc_auc": 0.9996939942843361,
+    "pr_auc": 0.9990522895994463,
+    "precision": 0.9947701624002202,
+    "recall": 0.9842047930283224,
+    "f1": 0.9894592744695414,
+    "brier": 0.002698153980295003,
+    "ece": 0.0014715501958749051,
+    "n": 12859,
+    "n_positive": 3672,
+    "threshold": 0.9,
+    "n_auto_approved": 3633,
+    "precision_at_auto_approve": 0.9947701624002202
+  },
+  "feature_importance": [
+    {
+      "feature": "jw_full",
+      "gain": 648
+    },
+    {
+      "feature": "len_delta_norm",
+      "gain": 576
+    },
+    {
+      "feature": "partial_ratio",
+      "gain": 549
+    },
+    {
+      "feature": "surname_tf_weight",
+      "gain": 530
+    },
+    {
+      "feature": "jw_sorted",
+      "gain": 489
+    },
+    {
+      "feature": "jw_surname",
+      "gain": 478
+    },
+    {
+      "feature": "token_sort_ratio",
+      "gain": 471
+    },
+    {
+      "feature": "lev_ratio_full",
+      "gain": 440
+    },
+    {
+      "feature": "jw_forename",
+      "gain": 422
+    },
+    {
+      "feature": "token_set_ratio",
+      "gain": 414
+    },
+    {
+      "feature": "any_initial_used",
+      "gain": 117
+    },
+    {
+      "feature": "forename_initial_match",
+      "gain": 98
+    },
+    {
+      "feature": "token_overlap_ratio",
+      "gain": 97
+    },
+    {
+      "feature": "surname_initial_match",
+      "gain": 49
+    },
+    {
+      "feature": "exact_raw",
+      "gain": 36
+    },
+    {
+      "feature": "n_tokens_payer",
+      "gain": 26
+    },
+    {
+      "feature": "soundex_match_surname",
+      "gain": 12
+    },
+    {
+      "feature": "metaphone_match_surname",
+      "gain": 12
+    },
+    {
+      "feature": "token_containment",
+      "gain": 12
+    },
+    {
+      "feature": "soundex_match_full",
+      "gain": 11
+    },
+    {
+      "feature": "token_count_delta",
+      "gain": 10
+    },
+    {
+      "feature": "candidate_is_corporate",
+      "gain": 6
+    },
+    {
+      "feature": "surname_exact",
+      "gain": 3
+    },
+    {
+      "feature": "exact_normalized",
+      "gain": 0
+    },
+    {
+      "feature": "exact_sorted",
+      "gain": 0
+    },
+    {
+      "feature": "forename_exact",
+      "gain": 0
+    },
+    {
+      "feature": "n_tokens_candidate",
+      "gain": 0
+    },
+    {
+      "feature": "payer_is_corporate",
+      "gain": 0
+    },
+    {
+      "feature": "remit_name_agreement",
+      "gain": 0
+    },
+    {
+      "feature": "account_fragment_match",
+      "gain": 0
+    },
+    {
+      "feature": "payer_account_seen_before",
+      "gain": 0
+    },
+    {
+      "feature": "payer_name_seen_before_count",
+      "gain": 0
+    }
+  ],
+  "fs_weight_table": [
+    {
+      "comparison_level": "exact",
+      "m": 0.616667,
+      "u": 0.000336,
+      "bayes_factor": 1837.99,
+      "match_weight_log2": 10.844,
+      "n_match": 6752,
+      "n_nonmatch": 9
+    },
+    {
+      "comparison_level": "exact_normalized",
+      "m": 0.122603,
+      "u": 0.000371,
+      "bayes_factor": 330.62,
+      "match_weight_log2": 8.369,
+      "n_match": 1342,
+      "n_nonmatch": 10
+    },
+    {
+      "comparison_level": "high_similarity",
+      "m": 0.1679,
+      "u": 0.003867,
+      "bayes_factor": 43.42,
+      "match_weight_log2": 5.44,
+      "n_match": 1838,
+      "n_nonmatch": 109
+    },
+    {
+      "comparison_level": "initial_match",
+      "m": 0.042511,
+      "u": 0.000194,
+      "bayes_factor": 218.86,
+      "match_weight_log2": 7.774,
+      "n_match": 465,
+      "n_nonmatch": 5
+    },
+    {
+      "comparison_level": "phonetic_match",
+      "m": 0.000502,
+      "u": 0.000406,
+      "bayes_factor": 1.24,
+      "match_weight_log2": 0.307,
+      "n_match": 5,
+      "n_nonmatch": 11
+    },
+    {
+      "comparison_level": "moderate_similarity",
+      "m": 0.035114,
+      "u": 0.046071,
+      "bayes_factor": 0.76,
+      "match_weight_log2": -0.392,
+      "n_match": 384,
+      "n_nonmatch": 1304
+    },
+    {
+      "comparison_level": "surname_only",
+      "m": 0.004703,
+      "u": 0.047625,
+      "bayes_factor": 0.1,
+      "match_weight_log2": -3.34,
+      "n_match": 51,
+      "n_nonmatch": 1348
+    },
+    {
+      "comparison_level": "no_match",
+      "m": 0.01,
+      "u": 0.90113,
+      "bayes_factor": 0.01,
+      "match_weight_log2": -6.494,
+      "n_match": 109,
+      "n_nonmatch": 25515
+    }
+  ],
+  "business": {
+    "total_events": 19859,
+    "sent_to_review": 2422,
+    "auto_resolved": 17437,
+    "auto_resolution_rate": 0.878,
+    "grip_volume_reduction_pct": 87.8,
+    "false_auto_approvals": 0,
+    "precision_at_auto_approve": 1.0,
+    "trust_summary": {
+      "total_identities_tracked": 477,
+      "by_state": {
+        "provisional": 135,
+        "suspended": 150,
+        "trusted": 192
+      },
+      "promotion_threshold": 3
+    },
+    "decision_breakdown": {
+      "AUTO_RESOLVE_CARDHOLDER": 17215,
+      "REVIEW_NEW_PAYER": 1254,
+      "REVIEW_PROVISIONAL_PAYER": 532,
+      "REVIEW_TRUST_SUSPENDED": 271,
+      "AUTO_RESOLVE_TRUSTED_PAYER": 222,
+      "REVIEW_LOW_CONFIDENCE": 216,
+      "REVIEW_AMBIGUOUS": 149
+    },
+    "alternate_payer_review_rate_by_occurrence": [
+      {
+        "occurrence": 1,
+        "n": 473,
+        "review_rate": 1.0
+      },
+      {
+        "occurrence": 2,
+        "n": 389,
+        "review_rate": 1.0
+      },
+      {
+        "occurrence": 3,
+        "n": 290,
+        "review_rate": 1.0
+      },
+      {
+        "occurrence": 4,
+        "n": 184,
+        "review_rate": 0.3152
+      },
+      {
+        "occurrence": 5,
+        "n": 95,
+        "review_rate": 0.3474
+      },
+      {
+        "occurrence": 6,
+        "n": 40,
+        "review_rate": 0.4
+      },
+      {
+        "occurrence": 7,
+        "n": 16,
+        "review_rate": 0.5
+      },
+      {
+        "occurrence": 8,
+        "n": 4,
+        "review_rate": 0.5
+      }
+    ]
+  }
+}

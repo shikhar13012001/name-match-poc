@@ -1,0 +1,21 @@
+{
+  "seed_pairs": 450,
+  "seed_categories": {
+    "cat1_noisy_variant": 302,
+    "cat2_different": 108,
+    "cat3_junk": 40
+  },
+  "cat1_rate": 0.6711,
+  "accounts": 1200,
+  "identities": 1713,
+  "events": 19859,
+  "pairs": 68013,
+  "positives": 19092,
+  "split_counts": {
+    "train": 39257,
+    "test": 13485,
+    "valid": 12859,
+    "test_holdout_family": 2412
+  },
+  "accounts_with_alternates": 422
+}
